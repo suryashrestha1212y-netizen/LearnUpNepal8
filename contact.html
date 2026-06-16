@@ -1,0 +1,208 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Contact LearnUpNepal for questions about online classes, course schedules, and support for students in Nepal.">
+    <meta name="theme-color" content="#030811">
+    <title>Contact LearnUpNepal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/jpeg" href="logo.jpeg">
+</head>
+
+<body>
+    <div class="loading-screen">
+        <div class="loading-logo">
+            <img src="assets/logo.jpeg" alt="LearnUpNepal" onerror="this.style.display='none'">
+            <span style="display:none;">LearnUpNepal</span>
+        </div>
+        <div class="loading-text">LearnUpNepal</div>
+        <div class="loading-bar">
+            <div class="loading-bar-fill"></div>
+        </div>
+    </div>
+
+    <nav aria-label="Primary navigation">
+        <a href="index.html" class="nav-logo">
+            <img src="logo.jpeg" alt="LearnUpNepal" onerror="this.style.display='none'">
+            <span>LearnUpNepal</span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="teacher.html" class="active">Teach</a></li>
+        </ul>
+
+        <div class="hamburger" role="button" tabindex="0" aria-label="Toggle navigation menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <canvas class="page-canvas"></canvas>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <div class="hero-copy">
+                    <span class="eyebrow">Contact Us</span>
+                    <h1>Have a Question? We’re Here to Help</h1>
+                    <p>Reach out for course information, scheduling help, or general questions about learning with us.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h1 class="section-title">Get In Touch</h1>
+                <p class="section-subtitle">We are ready to answer your questions and support your learning journey.</p>
+                <div class="contact-grid">
+                    <div class="contact-card">
+                        <p class="contact-icon">📍</p>
+                        <h3>Location</h3>
+                        <p>Kathmandu, Nepal</p>
+                    </div>
+                    <div class="contact-card">
+                        <p class="contact-icon">📧</p>
+                        <h3>Email</h3>
+                        <p><a href="mailto:learnupnepal@gmail.com">learnupnepal@gmail.com</a></p>
+                        <p class="text-muted">For inquiries and support, please contact us here. We respond within 24 hours on business days.</p>
+                    </div>
+                    <div class="contact-card">
+                        <p class="contact-icon">📞</p>
+                        <h3>Phone</h3>
+                        <p><a href="tel:+977-1-1234567">+9779767345947</a></p>
+                        <p class="text-muted">Available 7 days a week, 9:00 AM – 6:00 PM</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <p class="section-subtitle">Quick answers to common support questions.</p>
+                <div class="section-center">
+                    <div class="faq-card">
+                        <h3>What's the best way to contact support?</h3>
+                        <p>Email or the contact form are the best ways. We respond within 24 hours on business days.</p>
+                    </div>
+                    <div class="faq-card">
+                        <h3>Do you offer live chat support?</h3>
+                        <p>We currently offer email and phone support during office hours to ensure we can respond
+                            clearly and accurately.</p>
+                    </div>
+                    <div class="faq-card">
+                        <h3>Can I schedule a call?</h3>
+                        <p>Yes. Use the contact form and select "Course Inquiry" to request a call or follow-up message.
+                        </p>
+                    </div>
+                    <div class="faq-card">
+                        <h3>How quickly will you reply?</h3>
+                        <p>Our team aims to respond within one business day for most questions and support requests.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <section class="section">
+            <div class="container">
+                <div class="contact-form-panel">
+                    <div class="card">
+                        <h2>Send Us a Message</h2>
+                        <form class="contact-form">
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <input type="text" id="subject" name="subject" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="category">Category</label>
+                                <select id="category" name="category" required>
+                                    <option value="">Select a category...</option>
+                                    <option value="support">Course Support</option>
+                                    <option value="feedback">Feedback</option>
+                                    <option value="inquiry">Course Inquiry</option>
+                                    <option value="billing">Billing</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message"
+                                    required></textarea>
+                            </div>
+                            <div class="form-group form-checkbox">
+                                <input type="checkbox" id="privacy" name="privacy" required>
+                                <label for="privacy">I agree to the privacy policy and terms of service</label>
+                            </div>
+                            <button type="submit" class="btn-primary btn-block">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <img src="logo.jpeg" alt="LearnUpNepal" onerror="this.style.display='none'">
+                    <span>LearnUpNepal</span>
+                </div>
+                <p>Online classes and student support for school learning and beginner skills in Nepal.</p>
+                <!-- <div class="social-links">
+                    <a href="#" title="Facebook">f</a>
+                    <a href="#" title="Twitter">𝕏</a>
+                    <a href="#" title="LinkedIn">in</a>
+                    <a href="#" title="Instagram">📷</a>
+                </div> -->
+            </div>
+            <div class="footer-section1 footer-section">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a><br>
+                <a href="courses.html">Courses</a><br>
+                <a href="about.html">About Us</a><br>
+                <a href="contact.html">Contact</a><br>
+                <a href="teacher.html">Teacher</a>
+            </div>
+            <div class="footer-section2 footer-section">
+                <h3>Support</h3>
+                <a href="contact.html">Contact Us</a><br>
+                <a href="#" onclick="return false;">Help Center</a><br>
+                <a href="#" onclick="return false;">FAQ</a><br>
+                <a href="#" onclick="return false;">Privacy Policy</a>
+            </div>
+            <div class="footer-section3 footer-section">
+                <h3>Legal</h3>
+                <a href="#" onclick="return false;">Terms of Service</a><br>
+                <a href="#" onclick="return false;">Privacy Policy</a><br>
+                <a href="#" onclick="return false;">Cookie Policy</a><br>
+                <a href="#" onclick="return false;">Refund Policy</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 LearnUpNepal. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="three-scene.js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>

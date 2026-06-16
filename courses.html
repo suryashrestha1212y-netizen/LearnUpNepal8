@@ -1,0 +1,191 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Discover LearnUpNepal courses for school subjects, website development, Python programming, and beginner data skills.">
+    <meta name="theme-color" content="#030811">
+    <title>Courses - LearnUpNepal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/jpeg" href="logo.jpeg">
+</head>
+
+<body class="courses-page">
+    <div class="loading-screen">
+        <div class="loading-logo">
+            <img src="logo.jpeg" alt="LearnUpNepal" onerror="this.style.display='none'">
+            <span style="display:none;">LearnUpNepal</span>
+        </div>
+        <div class="loading-text">LearnUpNepal</div>
+        <div class="loading-bar">
+            <div class="loading-bar-fill"></div>
+        </div>
+    </div>
+
+    <nav aria-label="Primary navigation">
+        <a href="index.html" class="nav-logo">
+            <img src="logo.jpeg" alt="LearnUpNepal" onerror="this.style.display='none'">
+            <span>LearnUpNepal</span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="teacher.html" class="active">Teach</a></li>
+        </ul>
+
+        <div class="hamburger" role="button" tabindex="0" aria-label="Toggle navigation menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <canvas class="page-canvas"></canvas>
+
+    <main>
+        <section class="course-page-hero page-hero">
+            <div class="course-container container">
+                <div class="course-hero-copy hero-copy">
+                    <span class="eyebrow">Courses</span>
+                    <h1>Learn with Courses Built for School and Early Tech Skills</h1>
+                    <p>Choose from live classes in school subjects, web development, Python, and beginner data analysis.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h1 class="section-title">Explore Our Courses</h1>
+                <p class="section-subtitle">Courses designed for school learners and students beginning their coding
+                    journey.</p>
+                <div class="search-box">
+                    <input type="text" class="search-input" placeholder="Search courses...">
+                    <button class="search-button">Search</button>
+                </div>
+                <div class="filter-bar">
+                    <button class="filter-button active" data-filter="all">All</button>
+                    <button class="filter-button" data-filter="academic">Academic</button>
+                    <button class="filter-button" data-filter="web">Web</button>
+                    <button class="filter-button" data-filter="python">Python</button>
+                    <button class="filter-button" data-filter="data">Data</button>
+                </div>
+                <div class="course-grid">
+                    <div class="course-card" data-category="academic">
+                        <img class="course-image" src="Gemini_Generated_Image_7egkk57egkk57egk-clean.png" alt="">
+                        <div class="course-content">
+                            <h3 class="course-title">Class 4–7</h3>
+                            <p class="course-description">A supportive learning path designed to strengthen core subjects and build confidence for future success.</p>
+                            <a class="course-button" href="class4to7.html">View Classes</a>
+                        </div>
+                    </div>
+                    <div class="course-card" data-category="academic">
+                        <img class="course-image" src="Gemini_Generated_Image_h22x3yh22x3yh22x-clean.png" alt="">
+                        <div class="course-content">
+                            <h3 class="course-title">Class 8–10</h3>
+                            <p class="course-description">Prepare for academic success with clear instruction, critical thinking, and strong foundational knowledge.</p>
+                            <a class="course-button" href="class8to10.html">View Classes</a>
+                        </div>
+                    </div>
+                    <div class="course-card" data-category="academic">
+                        <img class="course-image" src="Gemini_Generated_Image_ms5xe6ms5xe6ms5x-clean.png" alt="">
+                        <div class="course-content">
+                            <h3 class="course-title">Class 11–12</h3>
+                            <p class="course-description">Master Science, Math, English, and Computer Science with expert guidance.</p>
+                            <a class="course-button" href="class11to12.html">View Classes</a>
+                        </div>
+                    </div>
+                    <div class="course-card" data-category="web">
+                        <img class="course-image" src="Gemini_Generated_Image_izso2yizso2yizso-clean.png" alt="">
+                        <div class="course-content">
+                            <h3 class="course-title">Website Development</h3>
+                            <p class="course-description">Learn HTML, CSS and JavaScript while building simple websites and projects.</p>
+                            <a class="course-button"
+                                href="https://wa.me/9779767345947?text=Hello%20LearnUpNepal,%0A%0AI%20would%20like%20to%20join%20the%20Website%20Development%20course.%20Please%20share%20details%20about%20the%20course%20curriculum,%20duration,%20fees,%20class%20schedule,%20and%20enrollment%20process.%0A%0AThank%20you."
+                                target="_blank">Join Cours</a>
+                        </div>
+                    </div>
+                    <div class="course-card" data-category="python">
+                        <img class="course-image" src="Screenshot 2026-06-16 191539.png" alt="">
+                        <div class="course-content">
+                            <h3 class="course-title">Python Programming</h3>
+                            <p class="course-description">A beginner-friendly introduction to Python with examples,exercises, and simple coding projects.</p>
+                            <a class="course-button"
+                                href="https://wa.me/9779767345947?text=Hello%20LearnUpNepal,%0A%0AI%20am%20interested%20in%20joining%20the%20Python%20Programming%20course.%20Please%20share%20details%20about%20the%20course%20curriculum,%20duration,%20fees,%20class%20schedule,%20and%20enrollment%20process.%0A%0AThank%20you."
+                                target="_blank">Join Course</a>
+                        </div>
+                    </div>
+                    <div class="course-card" data-category="data">
+                        <img class="course-image" src="Gemini_Generated_Image_5wjnt55wjnt55wjn-clean.png" alt="">
+                        <div class="course-content">
+                            <h3 class="course-title">Data Analysis Basics</h3>
+                            <p class="course-description">Understand data, create charts, and learn how information helps solve everyday problems.</p>
+                            <a class="course-button" href="https://wa.me/9779767345947?text=Hello%20LearnUpNepal,%0A%0AI%20am%20interested%20in%20joining%20the%20Data%20Analysis%20Basics%20course.%20Please%20share%20details%20about%20the%20course%20curriculum,%20duration,%20fees,%20class%20schedule,%20and%20enrollment%20process.%0A%0AThank%20you."target="_blank">Join Course</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-cta">
+            <div class="container section-cta-content">
+                <h2 class="section-title">Need Help Choosing a Course?</h2>
+                <p class="section-subtitle">Our team can help you find the right learning path for school subjects and beginner coding skills.</p>
+                <a href="contact.html" class="btn-primary btn-large">Get Personalized Guidance</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <img src="logo.jpeg" alt="LearnUpNepal" onerror="this.style.display='none'">
+                    <span>LearnUpNepal</span>
+                </div>
+                <p>Online learning for students in Nepal with practical school support and beginner skill courses.</p>
+                <!-- <div class="social-links">
+                    <a href="#" title="Facebook">f</a>
+                    <a href="#" title="Twitter">𝕏</a>
+                    <a href="#" title="LinkedIn">in</a>
+                    <a href="#" title="Instagram">📷</a>
+                </div> -->
+            </div>
+            <div class="footer-section1 footer-section">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a><br>
+                <a href="courses.html">Courses</a><br>
+                <a href="about.html">About Us</a><br>
+                <a href="contact.html">Contact</a><br>
+                <a href="teacher.html">Teacher</a>
+            </div>
+            <div class="footer-section2 footer-section">
+                <h3>Support</h3>
+                <a href="contact.html">Contact Us</a><br>
+                <a href="#" onclick="return false;">Help Center</a><br>
+                <a href="#" onclick="return false;">FAQ</a><br>
+                <a href="#" onclick="return false;">Privacy Policy</a>
+            </div>
+            <div class="footer-section3 footer-section">
+                <h3>Legal</h3>
+                <a href="#" onclick="return false;">Terms of Service</a><br>
+                <a href="#" onclick="return false;">Privacy Policy</a><br>
+                <a href="#" onclick="return false;">Cookie Policy</a><br>
+                <a href="#" onclick="return false;">Refund Policy</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 LearnUpNepal. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="three-scene.js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>

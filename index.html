@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="LearnUpNepal offers live online classes in Nepal for Class 4-12 students, plus courses in website development, Python, and beginner-level data skills.">
+    <meta name="theme-color" content="#030811">
+    <title>LearnUpNepal - Online Learning for Nepal Students</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap"
+        rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/jpeg" href="logo.jpeg">
+</head>
+
+<body>
+    <!-- LOADING SCREEN -->
+    <div class="loading-screen">
+        <div class="loading-logo">
+            <img src="logo.jpeg" alt="LearnUpNepal" onerror="this.style.display='none'">
+            <span style="display:none;">LearnUpNepal</span>
+        </div>
+        <div class="loading-text">LearnUpNepal</div>
+        <div class="loading-bar">
+            <div class="loading-bar-fill"></div>
+        </div>
+    </div>
+
+    <!-- NAVIGATION -->
+    <nav aria-label="Primary navigation">
+        <a href="index.html" class="nav-logo">
+            <img src="logo.jpeg" alt="LearnUpNepal" onerror="this.style.display='none'">
+            <span>LearnUpNepal</span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="teacher.html" class="active">Teach</a></li>
+
+        </ul>
+        <!-- <div class="nav-auth">
+            <button type="button" class="theme-toggle" title="Toggle dark/light mode"></button>
+            <a href="login.html" class="btn-login">Login</a>
+            <a href="register.html" class="btn-signup">Sign Up</a>
+        </div> -->
+        <div class="hamburger" aria-label="Open main menu" role="button" tabindex="0">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <main>
+        <!-- HERO SECTION -->
+        <section class="hero premium-bg">
+            <canvas class="hero-canvas"></canvas>
+            <div class="hero-streaks" aria-hidden="true">
+                <span style="--x: 15%; --y: 10%; --angle: 24deg; --delay: 0s;"></span>
+                <span style="--x: 80%; --y: 18%; --angle: -16deg; --delay: 1.2s;"></span>
+                <span style="--x: 33%; --y: 72%; --angle: 12deg; --delay: 2.1s;"></span>
+            </div>
+            <div class="hero-content">
+                <h1>Trusted Online Learning for Nepal Students</h1>
+                <p>Live classes through Google Meet for Class 4 to 12 academic subjects, Website Development, Python, and beginner data skills.</p>
+                <div class="hero-actions">
+                    <a href="courses.html" class="btn-primary">Explore Courses</a>
+                    <a href="contact.html" class="btn-secondary">Contact Us</a>
+                </div>
+                <div class="hero-badges">
+                    <span>Live classes with real teachers</span>
+                    <span>Support for Class 4–12 and beginner skills</span>
+                    <span>Flexible sessions for busy students</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- LEARNING ADVANTAGES SECTION -->
+        <section class="section section-premium">
+            <div class="container">
+                <div class="premium-intro">
+                    <h2 class="section-title">Learning That Feels Clear and Supportive</h2>
+                    <p class="section-subtitle">LearnUpNepal helps students develop confidence, solve problems clearly, and make steady progress in school and skill courses.</p>
+                </div>
+                <div class="premium-grid">
+                    <div class="premium-card">
+                        <h3>Live Online Lessons</h3>
+                        <p>Learn in real time on Google Meet with a teacher who answers questions, explains concepts, and keeps lessons focused.</p>
+                    </div>
+                    <div class="premium-card">
+                        <h3>Clear Class Notes</h3>
+                        <p>Every class includes easy-to-follow explanations, sample problems, and study guidance that supports homework and revision.</p>
+                    </div>
+                    <div class="premium-card">
+                        <h3>Academic and Skill Learning</h3>
+                        <p>Choose from school subjects, Website Development, Python Programming, and beginner-level data analysis courses.</p>
+                    </div>
+                    <div class="premium-card">
+                        <h3>Ongoing Support</h3>
+                        <p>Students receive regular feedback and encouragement so they stay motivated and build stronger study habits.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- FEATURES SECTION -->
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">Why Families Trust LearnUpNepal</h2>
+                <p class="section-subtitle">Focused support for school success and new learning skills.</p>
+
+                <div class="course-grid">
+                    <div class="card">
+                        <h3 class="feature-title">📚 Structured School Support</h3>
+                        <p>Our lessons help students understand school topics clearly and prepare for homework, tests, and class exams.</p>
+                    </div>
+                    <div class="card">
+                        <h3 class="feature-title">👩‍🏫 Helpful Tutors</h3>
+                        <p>Teachers explain lessons slowly, answer questions, and offer tips that make difficult ideas easier to follow.</p>
+                    </div>
+                    <div class="card">
+                        <h3 class="feature-title">🏠 Learn from Home</h3>
+                        <p>Join live online classes through Google Meet from anywhere in Nepal, with no need to travel long distances.</p>
+                    </div>
+                    <div class="card">
+                        <h3 class="feature-title">🧠 Confidence Building</h3>
+                        <p>We help students become more confident with practice, clear explanations, and steady progress each week.</p>
+                    </div>
+                    <div class="card">
+                        <h3 class="feature-title">💻 Practical Skill Courses</h3>
+                        <p>Learn practical subjects like Website Development, Python, and beginner data analysis alongside school studies.</p>
+                    </div>
+                    <div class="card">
+                        <h3 class="feature-title">🤝 Personal Attention</h3>
+                        <p>Small class sizes and one-to-one support help students stay on track and get help when they need it.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- LEARNING PROGRAMS SECTION -->
+        <section class="section section-alt">
+            <div class="container">
+                <h2 class="section-title">Choose a Learning Program</h2>
+                <p class="section-subtitle">Focused study paths for school subjects and skill development.</p>
+                <div class="feature-grid">
+                    <div class="feature-card">
+                        <h3>📚 Academic Classes (Class 4–12)</h3>
+                        <p>Live online lessons for Maths, Science, English, Nepali, Social Studies, and other school subjects.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>💻 Website Development</h3>
+                        <p>Learn the basics of web design, HTML, CSS, and JavaScript to build simple websites and online projects.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>🐍 Python Programming</h3>
+                        <p>Begin coding with Python through easy lessons, real examples, and hands-on exercises for beginners.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>📊 Data Science & Analysis</h3>
+                        <p>Learn how to work with data, create visual charts, and understand simple statistics using beginner-level tools.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- COURSE SPOTLIGHT SECTION -->
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">Popular Courses</h2>
+                <p class="section-subtitle">Courses built for everyday school success and early skill development.</p>
+                <div class="course-highlight-grid">
+                    <div class="course-highlight-card">
+                        <h3>💻 Website Development</h3>
+                        <p>Learn how websites are built using HTML, CSS, and JavaScript and complete simple web projects.</p>
+                    </div>
+                    <div class="course-highlight-card">
+                        <h3>🐍 Python Programming</h3>
+                        <p>Start coding with Python through easy lessons, exercises, and useful examples for beginners.</p>
+                    </div>
+                    <div class="course-highlight-card">
+                        <h3>📊 Data Science & Analysis</h3>
+                        <p>Learn how to work with data, create simple charts, and use basic tools to understand information clearly.</p>
+                    </div>
+                    <div class="course-highlight-card">
+                        <h3>📖 English Skills</h3>
+                        <p>Improve grammar, reading, writing, and speaking skills with lessons designed for school students.</p>
+                    </div>
+                    <div class="course-highlight-card">
+                        <h3>🎯 Exam Preparation</h3>
+                        <p>Get focused revision, practice questions, and study plans that make exam preparation easier.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TESTIMONIALS SECTION -->
+        <section class="section section-alt">
+            <div class="container">
+                <h2 class="section-title">What Families Say</h2>
+                <p class="section-subtitle">Real feedback from learners and parents who trust LearnUpNepal.</p>
+                <div class="testimonial-grid">
+                    <div class="testimonial-card">
+                        <p>“The live lessons helped my son understand Maths clearly. The teachers are patient and the classes feel personal.”</p>
+                        <strong>— Maya, Parent</strong>
+                    </div>
+                    <div class="testimonial-card">
+                        <p>“I loved the Python course. It was easy to follow and I finished my first project in just a few classes.”</p>
+                        <strong>— Arjun, Student</strong>
+                    </div>
+                    <div class="testimonial-card">
+                        <p>“The support and notes made exam preparation much simpler. The teachers always explain every step.”</p>
+                        <strong>— Sushma, Student</strong>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- STATISTICS SECTION -->
+        <section class="section">
+            <div class="container">
+                <div class="stats-section">
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-value">120+</div>
+                            <p class="text-slate-400">Students Supported in Nepal</p>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-value">4.8★</div>
+                            <p class="text-slate-400">Average Learner Feedback</p>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-value">30+</div>
+                            <p class="text-slate-400">Live Classes Delivered Weekly</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TEACHING VALUES SECTION -->
+        <section class="section section-alt">
+            <div class="container">
+                <h2 class="section-title">How We Teach</h2>
+                <p class="section-subtitle">A learning experience built around clarity, practice, and steady improvement.</p>
+                <div class="instructor-grid">
+                    <div class="instructor-card">
+                        <h3>📚 Clear Explanation</h3>
+                        <p>Lessons are designed to explain each topic in a simple and easy-to-follow way so students can learn with confidence.</p>
+                    </div>
+                    <div class="instructor-card">
+                        <h3>🎯 Regular Practice</h3>
+                        <p>Each class includes practice questions, examples, and revision tips to help students remember what they learn.</p>
+                    </div>
+                    <div class="instructor-card">
+                        <h3>💻 Skills for Today</h3>
+                        <p>Learn practical skills in Website Development, Python, and data analysis that build useful experience beyond school.</p>
+                    </div>
+                    <div class="instructor-card">
+                        <h3>🤝 Supportive Guidance</h3>
+                        <p>Teachers provide supportive feedback and help students overcome challenges in a positive way.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ SECTION -->
+        <section class="section">
+            <div class="container">
+                <div class="text-center mb-16">
+                    <h2 class="section-title section-heading">Frequently Asked Questions</h2>
+                    <p class="section-subtitle">Everything you need to know about learning with LearnUpNepal.</p>
+                </div>
+                <div class="faq-grid">
+                    <details class="faq-item" open>
+                        <summary class="faq-summary"><span>Who can join LearnUpNepal?</span><span class="faq-icon"><i class="fas fa-plus"></i></span></summary>
+                        <div class="faq-answer">Students from Class 4 to Class 12 are welcome, plus learners who want to build skills in websites, Python, and beginner data work.</div>
+                    </details>
+                    <details class="faq-item">
+                        <summary class="faq-summary"><span>How are classes conducted?</span><span class="faq-icon"><i class="fas fa-plus"></i></span></summary>
+                        <div class="faq-answer">Live online classes take place through Google Meet, so students can learn from home anywhere in Nepal.</div>
+                    </details>
+                    <details class="faq-item">
+                        <summary class="faq-summary"><span>Do I need prior coding experience?</span><span class="faq-icon"><i class="fas fa-plus"></i></span></summary>
+                        <div class="faq-answer">No coding experience is required for our beginner courses. We start with the basics and build skills step by step.</div>
+                    </details>
+                    <details class="faq-item">
+                        <summary class="faq-summary"><span>What subjects are available?</span><span class="faq-icon"><i class="fas fa-plus"></i></span></summary>
+                        <div class="faq-answer">We offer school subject support for Class 4–12, Website Development, Python Programming, Data Science, and exam preparation guidance.</div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA SECTION -->
+        <section class="section section-cta">
+            <div class="container container-cta">
+                <h2 class="section-title">Ready to Start Learning?</h2>
+                <p class="section-subtitle">Join thousands of students transforming their futures with LearnUpNepal</p>
+                <a href="contact.html" class="btn-primary btn-large">Start Your Journey Today</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <img src="logo.jpeg" alt="LearnUpNepal" onerror="this.style.display='none'">
+                    <span>LearnUpNepal</span>
+                </div>
+                <p>Online classes for students in Nepal with practical school support and beginner skill courses.</p>
+                <!-- <div class="social-links">
+                    <a href="#" title="Facebook">f</a>
+                    <a href="#" title="Twitter">𝕏</a>
+                    <a href="#" title="LinkedIn">in</a>
+                    <a href="#" title="Instagram">📷</a>
+                </div> -->
+            </div>
+
+            <div class="footer-section1 footer-section">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a><br>
+                <a href="courses.html">Courses</a><br>
+                <a href="about.html">About Us</a><br>
+                <a href="contact.html">Contact</a><br>
+                <a href="teacher.html">Teacher</a>
+            </div>
+
+            <div class="footer-section2 footer-section">
+                <h3>Support</h3>
+                <a href="contact.html">Contact Us</a><br>
+                <a href="#" onclick="return false;">Help Center</a><br>
+                <a href="#" onclick="return false;">FAQ</a><br>
+                <a href="#" onclick="return false;">Privacy Policy</a>
+            </div>
+
+            <div class="footer-section3 footer-section">
+                <h3>Legal</h3>
+                <a href="#" onclick="return false;">Terms of Service</a><br>
+                <a href="#" onclick="return false;">Privacy Policy</a><br>
+                <a href="#" onclick="return false;">Cookie Policy</a><br>
+                <a href="#" onclick="return false;">Refund Policy</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 LearnUpNepal. All rights reserved. Designed and developed with 💛</p>
+        </div>
+    </footer>
+
+    <!-- THREE.JS CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+    <!-- SCRIPTS -->
+    <script src="three-scene.js"></script>
+    <script src="main.js"></script>
+    <script>
+        // Subtle nav behavior: tighten and darken on scroll
+        (function () {
+            const nav = document.querySelector('nav');
+            if (!nav) return;
+            window.addEventListener('scroll', () => {
+                nav.classList.toggle('scrolled', window.scrollY > 24);
+            }, { passive: true });
+        })();
+    </script>
+</body>
+
+</html>

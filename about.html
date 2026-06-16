@@ -1,0 +1,186 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="LearnUpNepal is an online learning platform in Nepal offering live classes for Class 4 to 12 students and beginner skill courses in web development, Python, and data analysis.">
+    <meta name="theme-color" content="#030811">
+    <title>About LearnUpNepal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/jpeg" href="logo.jpeg">
+</head>
+
+<body>
+    <div class="loading-screen">
+        <div class="loading-logo">
+            <img src="assets/logo.jpeg" alt="LearnUpNepal" onerror="this.style.display='none'">
+            <span style="display:none;">LearnUpNepal</span>
+        </div>
+        <div class="loading-text">LearnUpNepal</div>
+        <div class="loading-bar">
+            <div class="loading-bar-fill"></div>
+        </div>
+    </div>
+
+    <nav aria-label="Primary navigation">
+        <a href="index.html" class="nav-logo">
+            <img src="logo.jpeg" alt="LearnUpNepal" onerror="this.style.display='none'">
+            <span>LearnUpNepal</span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="teacher.html" class="active">Teach</a></li>
+        </ul>
+        <!-- <div class="nav-auth">
+            <button type="button" class="theme-toggle" title="Toggle dark/light mode"></button>
+            <a href="login.html" class="btn-login">Login</a>
+            <a href="register.html" class="btn-signup">Sign Up</a>
+        </div> -->
+        <div class="hamburger" role="button" tabindex="0" aria-label="Toggle navigation menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <canvas class="page-canvas"></canvas>
+
+    <main>
+        <section class="about-page-hero page-hero">
+            <div class="about-container container">
+                <div class="about-hero-copy hero-copy">
+                    <span class="about-eyebrow eyebrow">About Us</span>
+                    <h1>Helping Nepal Students Learn Confidently</h1>
+                    <p>Live online classes and skill training designed to support school success and build practical ability.</p>
+                    <div class="about-hero-actions hero-actions">
+                        <a href="courses.html" class="about-btn-primary btn-primary">Browse Courses</a>
+                        <a href="contact.html" class="about-btn-secondary btn-secondary">Talk to Us</a>
+                    </div>
+                    <div class="about-hero-badges hero-badges">
+                        <span>Expert tutors for school and skills</span>
+                        <span>Flexible online lessons</span>
+                        <span>Support across Nepal</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-section">
+            <div class="about-container">
+                <h1 class="section-title">About LearnUpNepal</h1>
+                <p class="section-subtitle">Helping students from Class 4 to Class 12 learn clearly, confidently, and conveniently.</p>
+                <div class="about-content">
+                    <p>LearnUpNepal is an online learning platform dedicated to providing quality education for students from Class 4 to Class 12 across Nepal. Our goal is to make learning simple, clear, and accessible for every student, no matter where they are. We focus on building strong academic foundations through easy-to-understand lessons and practical teaching methods. Along with school subjects, we also help students develop important digital skills that are useful for the future.</p>
+                    <img src="choku.png" alt="">
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-alt">
+            <div class="container">
+                <h2 class="section-title">What We Offer</h2>
+                <p class="section-subtitle">Structured academic support plus modern digital skills training.</p>
+                <div class="course-grid">
+                    <div class="page-card">
+                        <h3>Core School Subjects</h3>
+                        <p>Structured learning for Class 4 through Class 12, designed to help students understand concepts deeply and feel more confident in class and exams.</p>
+                    </div>
+                    <div class="page-card">
+                        <h3>Website Development</h3>
+                        <p>Beginner-friendly website development lessons that introduce practical digital skills in an easy and engaging way.</p>
+                    </div>
+                    <div class="page-card">
+                        <h3>Python Programming</h3>
+                        <p>Hands-on Python training tailored for learners who want to build real coding experience from the start.</p>
+                    </div>
+                    <div class="page-card">
+                        <h3>Data Science &amp; Analysis</h3>
+                        <p>Practical data science and data analysis courses that help students develop useful skills for future studies and careers.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">Our Mission</h2>
+                <p class="section-subtitle">Making education more effective, affordable, and accessible for every learner.</p>
+                <p>Our mission is to support students in their learning journey by making education more effective, affordable, and accessible through online platforms like Google Meet. We believe every student has the potential to succeed with the right guidance.</p>
+            </div>
+        </section>
+
+        <section class="section section-alt">
+            <div class="container">
+                <h2 class="section-title">Why Learn With Us</h2>
+                <p class="section-subtitle">A teaching approach built on clarity, practice, and steady progress.</p>
+                <div class="course-grid">
+                    <div class="page-card">
+                        <h3>Clarity</h3>
+                        <p>We explain ideas clearly so students can grasp lessons faster and remember them longer.</p>
+                    </div>
+                    <div class="page-card">
+                        <h3>Practice</h3>
+                        <p>Regular exercises and guided review ensure students apply what they learn and improve continuously.</p>
+                    </div>
+                    <div class="page-card">
+                        <h3>Continuous Improvement</h3>
+                        <p>We help students gain confidence and performance through small, consistent steps and supportive feedback.</p>
+                    </div>
+                </div>
+                <!-- <p>Start your learning journey with LearnUpNepal and take a step toward a better future.</p> -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <img src="logo.jpeg" alt="LearnUpNepal" onerror="this.style.display='none'">
+                    <span>LearnUpNepal</span>
+                </div>
+                <p>Online classes for students in Nepal with practical school support and beginner skill courses.</p>
+                <!-- <div class="social-links">
+                    <a href="#" title="Facebook">f</a>
+                    <a href="#" title="Twitter">𝕏</a>
+                    <a href="#" title="LinkedIn">in</a>
+                    <a href="#" title="Instagram">📷</a>
+                </div> -->
+            </div>
+            <div class="footer-section1 footer-section">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a><br>
+                <a href="courses.html">Courses</a><br>
+                <a href="about.html">About Us</a><br>
+                <a href="contact.html">Contact</a><br>
+                <a href="teacher.html">Teacher</a>
+            </div>
+            <div class="footer-section2 footer-section">
+                <h3>Support</h3>
+                <a href="contact.html">Contact Us</a><br>
+                <a href="#" onclick="return false;">Help Center</a><br>
+                <a href="#" onclick="return false;">FAQ</a><br>
+                <a href="#" onclick="return false;">Privacy Policy</a>
+            </div>
+            <div class="footer-section3 footer-section">
+                <h3>Legal</h3>
+                <a href="#" onclick="return false;">Terms of Service</a><br>
+                <a href="#" onclick="return false;">Privacy Policy</a><br>
+                <a href="#" onclick="return false;">Cookie Policy</a><br>
+                <a href="#" onclick="return false;">Refund Policy</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 LearnUpNepal. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="three-scene.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>

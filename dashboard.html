@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="LearnUpNepal provides online study support for students in Nepal, including academic lessons and beginner skill classes.">
+    <meta name="theme-color" content="#030811">
+    <title>Student Dashboard - LearnUpNepal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/jpeg" href="logo.jpeg">
+</head>
+<body>
+    <!-- LOADING SCREEN -->
+    <div class="loading-screen">
+        <div class="loading-logo">
+            <img src="assets/logo.jpeg" alt="LearnUpNepal" onerror="this.style.display='none'">
+            <span style="display:none;">LearnUpNepal</span>
+        </div>
+        <div class="loading-text">LearnUpNepal</div>
+        <div class="loading-bar">
+            <div class="loading-bar-fill"></div>
+        </div>
+    </div>
+
+    <!-- NAVIGATION -->
+    <nav aria-label="Primary navigation">
+        <a href="index.html" class="nav-logo">
+            <img src="logo.jpeg" alt="LearnUpNepal" onerror="this.style.display='none'">
+            <span>LearnUpNepal</span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-auth">
+            <a href="login.html" class="btn-login" onclick="logout(); return false;">Logout</a>
+        </div>
+        <div class="hamburger" role="button" tabindex="0" aria-label="Toggle navigation menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Page canvas -->
+    <canvas class="page-canvas"></canvas>
+
+    <div class="dashboard-page">
+    <!-- DASHBOARD CONTAINER -->
+    <div class="dashboard-container">
+        <!-- SIDEBAR -->
+        <aside class="dashboard-sidebar">
+            <ul class="dashboard-sidebar-menu">
+                <li><a href="#overview" class="active">📊 Overview</a></li>
+                <li><a href="#courses">🎓 My Courses</a></li>
+                <li><a href="#learning">📚 Learning Path</a></li>
+                <li><a href="#achievements">🏆 Achievements</a></li>
+                <li><a href="#certificates">📜 Certificates</a></li>
+                <li><a href="#profile">👤 Profile</a></li>
+                <li><a href="#settings">⚙️ Settings</a></li>
+            </ul>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="dashboard-main">
+            <!-- HEADER -->
+            <div class="dashboard-header">
+                <h1 class="dashboard-title">Welcome, Student!</h1>
+                <div class="dashboard-meta">
+                    <span>Member Since</span>
+                    <span id="memberSince">Today</span>
+                </div>
+            </div>
+
+            <!-- STATISTICS -->
+            <section id="overview">
+                <h2 class="dashboard-section-title">📊 Overview</h2>
+                <div class="dashboard-stats">
+                    <div class="stat-card">
+                        <div class="stat-value">12</div>
+                        <div class="stat-label">Courses Enrolled</div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 75%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-value">8</div>
+                        <div class="stat-label">Courses Completed</div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 67%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-value">342</div>
+                        <div class="stat-label">Learning Hours</div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 85%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-value">3500</div>
+                        <div class="stat-label">Learning Points</div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 70%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- MY COURSES -->
+            <section id="courses" class="dashboard-section">
+                <h2 class="dashboard-section-title">🎓 My Courses</h2>
+                <div class="dashboard-grid dashboard-grid-3">
+                    <!-- Course 1 -->
+                    <div class="dashboard-card">
+                        <h3>Web Development Mastery</h3>
+                        <p>Progress: 75%</p>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 75%;"></div>
+                        </div>
+                        <p class="progress-text">30 of 40 lessons completed</p>
+                        <button class="btn-primary btn-block">Continue Learning</button>
+                    </div>
+
+                    <!-- Course 2 -->
+                    <div class="dashboard-card">
+                        <h3>Data Science Fundamentals</h3>
+                        <p>Progress: 60%</p>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 60%;"></div>
+                        </div>
+                        <p class="progress-text">30 of 50 lessons completed</p>
+                        <button class="btn-primary btn-block">Continue Learning</button>
+                    </div>
+
+                    <!-- Course 3 -->
+                    <div class="dashboard-card">
+                        <h3>Mobile App Development</h3>
+                        <p>Progress: 45%</p>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 45%;"></div>
+                        </div>
+                        <p class="progress-text">18 of 40 lessons completed</p>
+                        <button class="btn-primary btn-block">Continue Learning</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- LEARNING PATH -->
+            <section id="learning" class="dashboard-section">
+                <h2 class="dashboard-section-title">📚 Recommended Learning Path</h2>
+                <div class="dashboard-card">
+                    <h3>Full Stack Development Bootcamp</h3>
+                    <p class="dashboard-section-copy">Based on your interests, we recommend this comprehensive learning path that covers all essential skills.</p>
+                    <ol class="dashboard-learning-list">
+                        <li class="dashboard-learning-step">Complete Web Development Mastery ✓</li>
+                        <li class="dashboard-learning-step">Finish Data Science Fundamentals (In Progress)</li>
+                        <li class="dashboard-learning-step">Complete Mobile App Development</li>
+                        <li class="dashboard-learning-step">Start AI & Machine Learning Course</li>
+                        <li class="dashboard-learning-step">Complete Cloud Computing & DevOps</li>
+                    </ol>
+                    <button class="btn-primary">View Full Bootcamp</button>
+                </div>
+            </section>
+
+            <!-- ACHIEVEMENTS -->
+            <section id="achievements" class="dashboard-section">
+                <h2 class="dashboard-section-title">🏆 Achievements</h2>
+                <div class="dashboard-grid dashboard-grid-4">
+                    <div class="dashboard-card card-center">
+                        <p class="dashboard-stat-icon">🎯</p>
+                        <p class="dashboard-stat-label">First Step</p>
+                        <p class="dashboard-stat-meta">Completed first course</p>
+                    </div>
+
+                    <div class="dashboard-card card-center">
+                        <p class="dashboard-stat-icon">🔥</p>
+                        <p class="dashboard-stat-label">On Fire</p>
+                        <p class="dashboard-stat-meta">7-day streak</p>
+                    </div>
+
+                    <div class="dashboard-card card-center">
+                        <p class="dashboard-stat-icon">💡</p>
+                        <p class="dashboard-stat-label">Scholar</p>
+                        <p class="dashboard-stat-meta">Completed 3 courses</p>
+                    </div>
+
+                    <div class="dashboard-card card-center dashboard-card-muted">
+                        <p class="dashboard-stat-icon">⭐</p>
+                        <p class="dashboard-stat-label">Master</p>
+                        <p class="dashboard-stat-meta">Complete 10 courses</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CERTIFICATES -->
+            <section id="certificates" class="dashboard-section">
+                <h2 class="dashboard-section-title">📜 My Certificates</h2>
+                <div class="dashboard-grid dashboard-grid-3">
+                    <!-- Certificate 1 -->
+                    <div class="dashboard-card card-center dashboard-certificate-card">
+                        <p class="dashboard-cert-icon">📜</p>
+                        <h3>Web Development</h3>
+                        <p class="dashboard-cert-meta">Completed: January 15, 2024</p>
+                        <button class="btn-primary btn-block">Download Certificate</button>
+                    </div>
+
+                    <!-- Certificate 2 -->
+                    <div class="dashboard-card card-center dashboard-certificate-card">
+                        <p class="dashboard-cert-icon">📜</p>
+                        <h3>Digital Marketing</h3>
+                        <p class="dashboard-cert-meta">Completed: February 20, 2024</p>
+                        <button class="btn-primary btn-block">Download Certificate</button>
+                    </div>
+
+                    <!-- Certificate 3 -->
+                    <div class="dashboard-card card-center dashboard-certificate-card">
+                        <p class="dashboard-cert-icon">📜</p>
+                        <h3>UI/UX Design</h3>
+                        <p class="dashboard-cert-meta">Completed: March 10, 2024</p>
+                        <button class="btn-primary btn-block">Download Certificate</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- PROFILE -->
+            <section id="profile" class="dashboard-section">
+                <h2 class="dashboard-section-title">👤 Profile Information</h2>
+                <div class="dashboard-card">
+                    <div class="dashboard-profile-grid">
+                        <div>
+                            <p class="dashboard-profile-label">Full Name</p>
+                            <p class="dashboard-profile-value">Student Name</p>
+                        </div>
+
+                        <div>
+                            <p class="dashboard-profile-label">Email Address</p>
+                            <p class="dashboard-profile-value">student@example.com</p>
+                        </div>
+
+                        <div>
+                            <p class="dashboard-profile-label">Membership Level</p>
+                            <p class="dashboard-profile-value">Professional</p>
+                        </div>
+
+                        <div>
+                            <p class="dashboard-profile-label">Member Since</p>
+                            <p class="dashboard-profile-value">June 1, 2024</p>
+                        </div>
+                    </div>
+                    <button class="btn-primary btn-block">Edit Profile</button>
+                </div>
+            </section>
+
+            <!-- SETTINGS -->
+            <section id="settings" class="dashboard-section">
+                <h2 class="dashboard-section-title">⚙️ Settings</h2>
+                <div class="dashboard-card dashboard-settings-list">
+                    <h3>Notification Preferences</h3>
+                    <div>
+                        <div class="form-checkbox">
+                            <input type="checkbox" id="emailNotif" checked>
+                            <label for="emailNotif">Email notifications for course updates</label>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="form-checkbox">
+                            <input type="checkbox" id="pushNotif" checked>
+                            <label for="pushNotif">Push notifications for new announcements</label>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="form-checkbox">
+                            <input type="checkbox" id="weeklyNotif" checked>
+                            <label for="weeklyNotif">Weekly progress summary</label>
+                        </div>
+                    </div>
+
+                    <h3 class="dashboard-settings-heading">Privacy Settings</h3>
+                    <div>
+                        <div class="form-checkbox">
+                            <input type="checkbox" id="profilePublic">
+                            <label for="profilePublic">Make my profile public</label>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="form-checkbox">
+                            <input type="checkbox" id="progressShare" checked>
+                            <label for="progressShare">Share my progress with friends</label>
+                        </div>
+                    </div>
+
+                    <div class="dashboard-actions">
+                        <button class="btn-primary">Save Settings</button>
+                        <button class="btn-secondary" onclick="logout(); return false;">Logout</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+</div>
+
+    <!-- THREE.JS CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+    <!-- SCRIPTS -->
+    <script src="three-scene.js"></script>
+    <script src="main.js"></script>
+    
+    <script>
+        // Dashboard specific functions
+        function logout() {
+            localStorage.removeItem('user');
+            window.location.href = 'login.html';
+        }
+
+        // Set member since date
+        document.addEventListener('DOMContentLoaded', () => {
+            const user = JSON.parse(localStorage.getItem('user')) || {};
+            if (user.registrationTime) {
+                const date = new Date(user.registrationTime);
+                document.getElementById('memberSince').textContent = date.toLocaleDateString('en-US', {
+                    year: 'numeric',
+                    month: 'long',
+                    day: 'numeric'
+                });
+            }
+        });
+    </script>
+</body>
+</html>
